@@ -37,7 +37,7 @@ RUN --mount=type=cache,target=/go/pkg/mod \
     ./cmd/server
 
 # ---------- Runtime stage ----------
-FROM alpine:3.24
+FROM alpine:3.25
 
 RUN apk upgrade --no-cache \
     && addgroup -S linkforge \
